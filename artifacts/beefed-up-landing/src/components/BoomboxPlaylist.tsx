@@ -7,7 +7,7 @@ export default function BoomboxPlaylist(_props: Props) {
   return (
     <div style={{ width: "100%" }}>
       <iframe
-        src="https://bup-studio-pf43vzta.teamily.run/embed"
+        https://bup-studio-ready.beefedupp.workers.dev/embed"
         width="100%"
         height="168"
         style={{ border: 0, display: 'block' }}
